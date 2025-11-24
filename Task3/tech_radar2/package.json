@@ -1,0 +1,12 @@
+{
+  "name": "practicum-techradar",
+  "version": "1.0.0",
+  "license": "MIT",
+  "scripts": {
+    "build": "../tech_radar/node_modules/.bin/techradar build",
+    "serve": "../tech_radar/node_modules/.bin/techradar serve"
+  },
+  "dependencies": {
+    "aoe_technology_radar": "^4"
+  }
+}
